@@ -39,3 +39,10 @@ Dentro de un servidor, usa una o más opciones:
 El comando requiere permisos de administrador en el servidor y, además, valida que quien lo ejecute coincida con `OWNER_ID`. Los cambios afectan el perfil global del bot, no solo un servidor. La API de Discord puede aplicar límites de frecuencia o rechazar ciertos nombres e imágenes; si eso ocurre, la respuesta indicará que el cambio falló.
 
 El comando se registra al iniciar el bot. Si se prueba en un servidor nuevo, configura temporalmente `GUILD_ID` en Railway y reinicia el servicio; cuando termines las pruebas, puedes quitarlo para registrar el comando globalmente.
+
+
+## Comando `.ban @usuario motivo`
+
+El comando de baneo usa prefijo de texto, no `/`. Ejemplo: `.ban @usuario spam repetido`. La persona que lo ejecuta y el bot deben tener el permiso **Banear miembros**; además, el rol del bot debe estar por encima del usuario que se intenta banear. El motivo se añade al registro de auditoría del servidor.
+
+Para que el bot lea el prefijo, activa **Message Content Intent** en Discord Developer Portal → aplicación → **Bot** → **Privileged Gateway Intents**. El bot también necesita el permiso **Ban Members** al invitarlo o mediante su rol en el servidor. Si no está desplegado en Railway todavía, integra la rama `feature/perfilbot` en la rama que Railway ejecuta y reinicia el servicio.
