@@ -26,4 +26,4 @@ El usuario debe mencionarse seleccionándolo como mención real de Discord. El m
 
 Este repositorio usa `package.json` y el comando `npm start`; no necesita un archivo `start.sh`. En el servicio de Railway deja **Root Directory** en `/` (o vacío), borra cualquier **Build Command** personalizado como `start.sh` y usa `npm start` como **Start Command**. Railpack podrá detectar Node.js por `package.json`.
 
-Integra la rama `feature/perfilbot` en la rama desplegada por Railway para recibir esta versión. Después revisa los logs del despliegue y del servicio.
+La versión actual ya está en `main`. Si Railway despliega desde `main`, debería iniciar un nuevo despliegue automáticamente; después revisa los logs del despliegue y del servicio.
